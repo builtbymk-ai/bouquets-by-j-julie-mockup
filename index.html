@@ -15,6 +15,20 @@
   .hero { background: linear-gradient(135deg, #f7d9c4, #f3b8c6); border-radius: 20px; padding: 34px 24px; text-align: center; margin: 20px 0; }
   .hero h2 { font-size: 30px; margin: 0 0 8px; font-weight: 500; }
   .hero p { font-family: Arial, sans-serif; margin: 0 auto; max-width: 620px; line-height: 1.5; }
+  .valentine { display: grid; grid-template-columns: 1fr 1fr; gap: 0; background: #fff5f5; border: 2px solid #d6336c; border-radius: 20px; overflow: hidden; margin: 20px 0; }
+  .valentine img { width: 100%; height: 100%; min-height: 260px; object-fit: cover; display: block; }
+  .valentine .vtext { padding: 28px 24px; text-align: left; }
+  .valentine .vtag { font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; letter-spacing: 2px; color: #d6336c; }
+  .valentine h2 { font-size: 32px; margin: 8px 0; font-weight: 500; color: #8f1d4e; }
+  .valentine p { font-family: Arial, sans-serif; font-size: 15px; line-height: 1.55; color: #5c2434; }
+  .vcta { display: inline-block; background: #d6336c; color: #fff !important; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding: 12px 22px; border-radius: 999px; text-decoration: none; margin-top: 10px; }
+  .vlink { font-family: Arial, sans-serif; font-size: 13px; color: #a85b3a; font-weight: bold; }
+  .prow { display: flex; justify-content: space-between; font-family: Arial, sans-serif; font-size: 14px; padding: 7px 0; border-bottom: 1px dotted #d8bda9; }
+  .prow b { font-weight: bold; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  .chip { font-family: Arial, sans-serif; font-size: 13px; background: #fff1e6; border: 1px solid #eed9cb; border-radius: 999px; padding: 6px 14px; }
+  .sectiontitle { font-size: 28px; font-weight: 500; text-align: center; margin: 30px 0 4px; }
+  .sectionsub { font-family: Arial, sans-serif; font-size: 14px; color: #7a5a4a; text-align: center; margin: 0 0 6px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 22px 0; }
   .card { background: #ffffff; border: 1px solid #eed9cb; border-radius: 16px; padding: 18px; }
   .card img { width: 100%; height: 240px; object-fit: cover; border-radius: 12px; display: block; margin-bottom: 12px; }
@@ -34,7 +48,7 @@
   .step { background: #fff1e6; border-radius: 14px; padding: 16px; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.5; }
   .step b { display: block; margin-bottom: 4px; }
   footer { text-align: center; font-family: Arial, sans-serif; color: #8a6a58; font-size: 13px; margin-top: 26px; }
-  @media (max-width: 640px) { .row { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
+  @media (max-width: 640px) { .row { grid-template-columns: 1fr; } h1 { font-size: 32px; } .valentine { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -46,9 +60,16 @@
     <p class="sub">Miami florist - real &amp; eternal bouquets, made to order</p>
   </header>
 
-  <section class="hero">
-    <h2>Order in 2 minutes, no DM back-and-forth</h2>
-    <p>Pick a bouquet style, tell us the occasion and date, pay the 50% deposit to lock it in. We reply on WhatsApp with your order summary.</p>
+  <section class="valentine">
+    <img src="Mockup-Valentine-Post.jpg" alt="Valentine's Day menu graphic from @bouquetsbyjjulie">
+    <div class="vtext">
+      <span class="vtag">VALENTINE'S 2027</span>
+      <h2>Pre-orders now open</h2>
+      <p>Pre-order deadline: <b>February 5th</b> - anything after that has a <b>$40 rush fee</b> included. Please order at least 3-5 days in advance so your bouquet is ready on time.</p>
+      <p>DM or text <b>(786) 630-8006</b> with any questions, or send your order request below.</p>
+      <a class="vcta" href="#order">Pre-order yours</a>
+      <p><a class="vlink" href="https://www.instagram.com/p/DhgbAuEIya_/" target="_blank" rel="noopener">See the Valentine's post on Instagram</a></p>
+    </div>
   </section>
 
   <section class="grid">
@@ -82,7 +103,54 @@
     </article>
   </section>
 
-  <form onsubmit="event.preventDefault(); document.getElementById('thanks').hidden = false;">
+  <h2 class="sectiontitle">Price list</h2>
+  <p class="sectionsub">From @bouquetsbyjjulie - any other sizes, message to verify pricing through DM.</p>
+  <section class="grid">
+    <article class="card">
+      <h3>Real Rose Bouquets</h3>
+      <div class="prow"><span>12CT</span><b>$45</b></div>
+      <div class="prow"><span>25CT</span><b>$70</b></div>
+      <div class="prow"><span>50CT</span><b>$130</b></div>
+      <div class="prow"><span>75CT</span><b>$175</b></div>
+      <div class="prow"><span>100CT</span><b>$225</b></div>
+    </article>
+    <article class="card">
+      <h3>Eternal Bouquets</h3>
+      <div class="prow"><span>15CT</span><b>$38</b></div>
+      <div class="prow"><span>18CT</span><b>$45</b></div>
+      <div class="prow"><span>20CT</span><b>$50</b></div>
+      <div class="prow"><span>25CT</span><b>$65</b></div>
+      <div class="prow"><span>35CT</span><b>$87</b></div>
+      <div class="prow"><span>40CT</span><b>$100</b></div>
+      <div class="prow"><span>50CT</span><b>$125</b></div>
+    </article>
+    <article class="card">
+      <h3>Money Bouquets</h3>
+      <div class="prow"><span>$25CT</span><b>$20</b></div>
+      <div class="prow"><span>$50CT</span><b>$45</b></div>
+      <div class="prow"><span>$100CT</span><b>$55</b></div>
+      <div class="prow"><span>$150CT</span><b>$100</b></div>
+      <p>Flowers added to money bouquets are an additional cost.</p>
+      <div class="prow"><span>Men Sock Bouquet</span><b>$55</b></div>
+      <p>All items will need to be brought or sent beforehand.</p>
+    </article>
+  </section>
+
+  <section class="card" style="margin-top:16px;">
+    <h3>Colors</h3>
+    <div class="chips">
+      <span class="chip">Pink</span><span class="chip">Yellow</span><span class="chip">Green</span><span class="chip">Orange</span><span class="chip">Brown</span><span class="chip">Purple</span><span class="chip">Red</span><span class="chip">Blue</span><span class="chip">Black</span><span class="chip">White</span>
+    </div>
+    <p>Any other specific colors you may want is fine as well - let her know ahead of time.</p>
+    <h3>Add-ons</h3>
+    <div class="chips">
+      <span class="chip">Ribbon + lettering $5</span><span class="chip">Butterfly (silver/gold) $2</span><span class="chip">Fairy lights $8</span><span class="chip">Crowns (silver/gold) $5</span><span class="chip">Pearl mesh $2</span><span class="chip">Glitter $5+</span><span class="chip">Gems/pearls $2</span><span class="chip">Baby breath $10</span><span class="chip">Plushies $5+</span><span class="chip">Bows $2</span><span class="chip">Polaroid photo $5</span>
+    </div>
+    <h3>Payment methods</h3>
+    <p>7866308006 &nbsp;·&nbsp; CashApp $julixxnyy &nbsp;·&nbsp; Apple Pay &nbsp;·&nbsp; Cash</p>
+  </section>
+
+  <form id="order" onsubmit="event.preventDefault(); document.getElementById('thanks').hidden = false;">
     <h2>Place an order request</h2>
     <p class="hint">This form is a concept. On the live site it sends details straight to the florist with a deposit link.</p>
 
